@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="460" viewBox="0 0 1440 460" role="img" aria-labelledby="title desc">
+  <title id="title">A visual map from raw data to intelligent systems</title>
+  <desc id="desc">An abstract AI lab scene with data streams, a luminous neural core, retrieval nodes and a generated response panel.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#080D19"/><stop offset=".55" stop-color="#0D1528"/><stop offset="1" stop-color="#17132D"/></linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#48D9F2"/><stop offset=".53" stop-color="#788DFF"/><stop offset="1" stop-color="#C17BFF"/></linearGradient>
+    <radialGradient id="core"><stop stop-color="#8F8EFF" stop-opacity=".45"/><stop offset="1" stop-color="#8F8EFF" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#AAB9FF" stroke-opacity=".045"/></pattern>
+    <filter id="blur"><feGaussianBlur stdDeviation="24"/></filter>
+  </defs>
+  <rect width="1440" height="460" rx="24" fill="url(#bg)"/><rect width="1440" height="460" rx="24" fill="url(#grid)"/>
+  <ellipse cx="930" cy="228" rx="290" ry="230" fill="url(#core)" filter="url(#blur)"/>
+  <g fill="none" stroke="url(#line)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M92 120h150v52h100m-250 66h150m-150 66h250m-250 70h125v-40h125" stroke-opacity=".6"/>
+    <path d="M342 172h82l55 56m-137 76h85l54-76m-54 116 56-40m-56-212 56 84" stroke-opacity=".55"/>
+    <path d="m479 228 94-78 82 64 87-82 74 80 96-46 84 82 99-95m-521 139 81-78 80 64 96-64 80 86 84-82 99 95m-520-229 95 156 82-78 87 118 74-130 96 72 84-87 99 95" stroke-opacity=".55"/>
+    <path d="M824 148 907 88l83 60-24 94 24 92-83 60-83-60 24-92z" stroke-width="2"/>
+    <path d="M907 88v244m-83-184 83 60 83-60m-166 154 83-60 83 60m-166 0 83 90 83-90" stroke-opacity=".7"/>
+    <path d="M1074 171h72v-52h185m-185 52v73h135m-135 0v72h185m-185-72h-40" stroke-opacity=".7"/>
+  </g>
+  <g fill="#B5B8FF">
+    <circle cx="92" cy="120" r="4"/><circle cx="92" cy="238" r="4"/><circle cx="92" cy="304" r="4"/><circle cx="92" cy="374" r="4"/>
+    <circle cx="342" cy="172" r="4"/><circle cx="342" cy="304" r="4"/><circle cx="342" cy="420" r="4"/>
+    <circle cx="479" cy="228" r="4"/><circle cx="655" cy="214" r="4"/><circle cx="742" cy="132" r="4"/><circle cx="816" cy="212" r="4"/>
+    <circle cx="907" cy="88" r="5"/><circle cx="990" cy="148" r="4"/><circle cx="990" cy="332" r="4"/><circle cx="907" cy="392" r="5"/><circle cx="824" cy="332" r="4"/><circle cx="824" cy="148" r="4"/>
+    <circle cx="1074" cy="171" r="4"/><circle cx="1146" cy="119" r="4"/><circle cx="1146" cy="244" r="4"/><circle cx="1146" cy="316" r="4"/>
+  </g>
+  <g fill="none" stroke="#7285FF" stroke-opacity=".55">
+    <rect x="1174" y="79" width="194" height="83" rx="12"/><path d="M1193 101h86m-86 15h151m-151 15h112"/>
+    <rect x="1209" y="203" width="159" height="80" rx="12"/><path d="M1228 224h73m-73 15h120m-120 15h94"/>
+    <rect x="1174" y="305" width="194" height="83" rx="12"/><path d="M1193 327h86m-86 15h151m-151 15h112"/>
+  </g>
+  <g fill="#4CD9F1"><circle cx="1188" cy="99" r="3"/><circle cx="1223" cy="223" r="3"/><circle cx="1188" cy="325" r="3"/></g>
+  <g fill="#8090FF" fill-opacity=".7"><circle cx="879" cy="208" r="3"/><circle cx="937" cy="208" r="3"/><circle cx="907" cy="239" r="3"/><circle cx="879" cy="270" r="3"/><circle cx="937" cy="270" r="3"/></g>
+  <text x="93" y="68" fill="#65D9EF" font-family="monospace" font-size="12" letter-spacing="3">DATA IN / MODELS AT WORK / VALUE OUT</text>
+  <text x="93" y="147" fill="#F3F5FF" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="700" letter-spacing="1">01  INGEST</text>
+  <text x="93" y="265" fill="#F3F5FF" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="700" letter-spacing="1">02  LEARN</text>
+  <text x="93" y="332" fill="#F3F5FF" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="700" letter-spacing="1">03  RETRIEVE</text>
+  <text x="93" y="404" fill="#F3F5FF" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="700" letter-spacing="1">04  DELIVER</text>
+  <text x="860" y="229" fill="#F5F6FF" font-family="monospace" font-size="12" letter-spacing="1">AI CORE</text>
+</svg>
