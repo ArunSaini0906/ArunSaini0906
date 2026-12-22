@@ -180,8 +180,8 @@ An interactive business intelligence dashboard for exploring streaming and artis
 <br />
 
 <div align="center">
-<sub>04 — SPECIALIZATION</sub>
-<h1>WHAT I BUILD</h1>
+<h1>SPECIALIZATION</h1>
+<h2>WHAT I BUILD</h2>
 <img src="./assets/specialization-map.svg" alt="Four visual themes: machine learning, generative AI, data engineering, and analytics" width="100%" />
 </div>
 
